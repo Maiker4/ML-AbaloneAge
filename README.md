@@ -30,11 +30,12 @@ Ao final, temos o seguinte cenário:
 
 Original:
 
-<img width="1507" height="337" alt="image" src="https://github.com/user-attachments/assets/5f7066a7-7371-4c91-9d14-636ee68968c9" />
+<img width="1176" height="313" alt="image" src="https://github.com/user-attachments/assets/16b2b2c8-38bd-4c01-8d33-48ebfeead4f8" />
 
 Dados limpos:
 
-<img width="1517" height="334" alt="image" src="https://github.com/user-attachments/assets/26b28553-4080-415d-994a-79ad6afcde8a" />
+<img width="1179" height="316" alt="image" src="https://github.com/user-attachments/assets/c5cf0be8-aaf3-4998-8393-0789065b25ad" />
+
 
 Ok, uma vez tratados os dados, vamos ao modelo.
 
@@ -55,6 +56,23 @@ Nesse pipe usei 20% dos dados como test size:
 <img width="939" height="374" alt="image" src="https://github.com/user-attachments/assets/93c671c5-97d9-4157-a87b-d1498a0f7035" />
 
 Uma vez que dei fit nos modelos, o RMSE dos 5 modelos ficou semelhante, então decidi seguir com o Random Forest mesmo.
+
+Usei o predict pra medir o valor do erro quadrático do modelo R²:
+<img width="990" height="161" alt="image" src="https://github.com/user-attachments/assets/fe2c8285-6c10-4826-a6b7-5f65f98f3333" />
+
+Com os dados que possuo em mãos, não foi um resultado muito satisfatório, nem chegou a 60%. Tentei criar algumas variáveis personalizadas na tentativa de encontrar relações ocultas nas variáveis (engenharia de feature), porém o resultado não se alterou de maneira satisfatória:
+
+<img width="1190" height="328" alt="image" src="https://github.com/user-attachments/assets/c34df1b8-a508-4135-a9d2-1b73aa469f67" />
+
+<img width="1364" height="852" alt="image" src="https://github.com/user-attachments/assets/9f777a57-d23b-45ac-8a34-261216e938fa" />
+
+Ainda sim insisti em passar o modelo por todo o pipeline, dessa vez fazendo a predição usando o modelo de regressão linear e o Random Forest que tinha utilizado anteriormente. Resultado final, certa de 2~3% de melhora no resultado do nosso modelo.
+
+<img width="1020" height="370" alt="image" src="https://github.com/user-attachments/assets/11787c8d-8839-4d15-84f9-cc4251366f19" />
+
+
+
+
 
 
 
